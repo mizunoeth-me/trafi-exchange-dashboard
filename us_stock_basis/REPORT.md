@@ -1,6 +1,6 @@
 # 美股 Top10 基差与资金费率分析
 
-生成时间：2026-11-29T13:55:34.683026+00:00
+生成时间：2026-11-30T01:49:09.792573+00:00
 研究窗口：2026-10-30T04:00:00+00:00 至 2026-11-29T05:00:00+00:00（右端不含）。
 
 ## 样本与口径
@@ -39,7 +39,7 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 | MU | 本所现货—合约 | okx / futures / MU-USDT-SWAP ↔ okx / spot / XMU-USDT | 5.22 | 5.53 | 18.49 / 15.71 | 99.9% / 90.6% |
 | CRCL | 合约跨平台 | aster / futures / CRCLUSDT ↔ gateio / futures / CRCL_USDT | -2.86 | -1.66 | 34.02 / 26.56 | 83.4% / 44.0% |
 | CRCL | 合约跨平台 | aster / futures / CRCLUSDT ↔ bybit / futures / CRCLUSDT | 0.00 | 0.00 | 32.74 / 25.57 | 83.4% / 44.0% |
-| CRCL | 本所现货—合约 | okx / futures / CRCL-USDT-SWAP ↔ okx / spot / XCRCL-USDT | -2.07 | -2.96 | 17.75 / 17.41 | 99.9% / 94.0% |
+| CRCL | 本所现货—合约 | okx / futures / CRCL-USDT-SWAP ↔ okx / spot / XCRCL-USDT | -2.07 | -2.94 | 17.75 / 16.83 | 99.9% / 97.5% |
 | MSTR | 合约跨平台 | aster / futures / MSTRUSDT ↔ gateio / futures / MSTR_USDT | -2.44 | -0.75 | 35.00 / 27.49 | 90.4% / 59.8% |
 | MSTR | 合约跨平台 | aster / futures / MSTRUSDT ↔ bybit / futures / MSTRUSDT | 1.09 | 1.51 | 35.72 / 25.88 | 90.4% / 59.8% |
 | MSTR | 本所现货—合约 | okx / futures / MSTR-USDT-SWAP ↔ okx / spot / XMSTR-USDT | 3.65 | 3.32 | 13.33 / 16.13 | 99.9% / 98.8% |
@@ -54,12 +54,12 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 | TSLA | 本所现货—合约 | okx / futures / TSLA-USDT-SWAP ↔ okx / spot / XTSLA-USDT | 4.80 | 5.02 | 16.26 / 12.49 | 95.1% / 71.6% |
 | HOOD | 合约跨平台 | aster / futures / HOODUSDT ↔ gateio / futures / HOOD_USDT | 4.74 | 6.09 | 36.48 / 28.68 | 71.7% / 23.4% |
 | HOOD | 合约跨平台 | aster / futures / HOODUSDT ↔ bybit / futures / HOODUSDT | 2.35 | 3.62 | 34.39 / 26.39 | 71.7% / 23.5% |
-| HOOD | 本所现货—合约 | okx / futures / HOOD-USDT-SWAP ↔ okx / spot / XHOOD-USDT | 6.80 | 6.32 | 28.07 / 21.01 | 91.9% / 57.2% |
+| HOOD | 本所现货—合约 | okx / futures / HOOD-USDT-SWAP ↔ okx / spot / XHOOD-USDT | 6.80 | 6.28 | 28.07 / 20.98 | 91.9% / 57.9% |
 
 ## 可比配对的整体特征
 
 - 跨平台合约：98 组配对同时达到两类时段的描述性门槛，其中 49 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 2.25 bps 变为非常规盘 2.22 bps；这是本窗口的描述性观察，不是显著性或因果结论。
-- 同平台现货—合约：8 组配对同时达到两类时段的描述性门槛，其中 2 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 5.00 bps 变为非常规盘 4.80 bps；这是本窗口的描述性观察，不是显著性或因果结论。
+- 同平台现货—合约：8 组配对同时达到两类时段的描述性门槛，其中 1 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 5.00 bps 变为非常规盘 4.80 bps；这是本窗口的描述性观察，不是显著性或因果结论。
 
 ## 资金费率的交易时段对比
 
