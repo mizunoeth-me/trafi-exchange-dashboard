@@ -3,8 +3,8 @@
 范围：Binance、Bybit、OKX、Bitget、Gate.io。排名、市场配对、基差、资金费率及覆盖率均只计 CEX。
 选样快照：2026-09-18T06:19:32.597373+00:00；与原版使用同一批快照，仅改变平台范围。CEX 第十名为 MRVL，原版 GOOGL 不在本版 Top10。
 
-生成时间：2026-12-01T01:52:18.603262+00:00
-研究窗口：2026-10-31T04:00:00+00:00 至 2026-11-30T05:00:00+00:00（右端不含）。
+生成时间：2026-12-01T14:10:36.820273+00:00
+研究窗口：2026-11-01T04:00:00+00:00 至 2026-12-01T05:00:00+00:00（右端不含）。
 
 ## 样本与口径
 
@@ -31,38 +31,38 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 
 | 标的 | 类别 | 配对 A / B | 常规盘基差中位数 bps | 非常规盘基差中位数 bps | 常规/非常规绝对P95 | 有效覆盖率 |
 | --- | --- | --- | ---: | ---: | --- | --- |
-| SNDK | 合约跨平台 | bitget / futures / SNDKUSDT ↔ bybit / futures / SNDKUSDT | 70000.75 | 69993.04 | 70038.18 / 70027.06 | 100.0% / 99.4% |
-| SNDK | 合约跨平台 | binance / futures / SNDKUSDT ↔ bybit / futures / SNDKUSDT | 69994.55 | 69992.35 | 70026.27 / 70021.42 | 100.0% / 99.1% |
-| SNDK | 本所现货—合约 | okx / futures / SNDK-USDT-SWAP ↔ okx / spot / XSNDK-USDT | -2.39 | -2.21 | 17.93 / 17.04 | 99.9% / 94.5% |
-| SPCX | 合约跨平台 | binance / futures / SPCXUSDT ↔ bybit / futures / SPCXUSDT | 0.00 | -0.71 | 9.08 / 8.74 | 100.0% / 100.0% |
-| SPCX | 合约跨平台 | binance / futures / SPCXUSDT ↔ gateio / futures / SPCX_USDT | -2.28 | -1.61 | 8.64 / 8.46 | 100.0% / 100.0% |
-| SPCX | 本所现货—合约 | okx / futures / SPCX-USDT-SWAP ↔ okx / spot / XSPCX-USDT | 3.95 | 3.79 | 14.26 / 11.37 | 99.4% / 95.6% |
-| MU | 合约跨平台 | bitget / futures / MUUSDT ↔ gateio / futures / MU_USDT | -2.96 | -2.54 | 7.35 / 6.86 | 100.0% / 100.0% |
-| MU | 合约跨平台 | bybit / futures / MUUSDT ↔ gateio / futures / MU_USDT | -1.73 | -1.96 | 6.44 / 6.18 | 100.0% / 100.0% |
-| MU | 本所现货—合约 | okx / futures / MU-USDT-SWAP ↔ okx / spot / XMU-USDT | 4.94 | 5.47 | 18.48 / 15.77 | 99.9% / 90.6% |
-| CRCL | 合约跨平台 | binance / futures / CRCLUSDT ↔ gateio / futures / CRCL_USDT | -2.68 | -2.09 | 9.66 / 10.34 | 100.0% / 100.0% |
-| CRCL | 合约跨平台 | bybit / futures / CRCLUSDT ↔ gateio / futures / CRCL_USDT | -1.87 | -2.75 | 9.33 / 10.35 | 100.0% / 100.0% |
-| CRCL | 本所现货—合约 | okx / futures / CRCL-USDT-SWAP ↔ okx / spot / XCRCL-USDT | -1.98 | -2.66 | 17.21 / 16.24 | 99.9% / 97.4% |
-| MSTR | 合约跨平台 | bybit / futures / MSTRUSDT ↔ gateio / futures / MSTR_USDT | -2.99 | -2.42 | 10.95 / 11.27 | 100.0% / 100.0% |
-| MSTR | 合约跨平台 | binance / futures / MSTRUSDT ↔ gateio / futures / MSTR_USDT | -2.43 | -2.03 | 10.01 / 11.18 | 100.0% / 100.0% |
-| MSTR | 本所现货—合约 | okx / futures / MSTR-USDT-SWAP ↔ okx / spot / XMSTR-USDT | 3.69 | 3.14 | 13.36 / 16.13 | 99.9% / 98.8% |
-| INTC | 合约跨平台 | bitget / futures / INTCUSDT ↔ gateio / futures / INTC_USDT | -1.83 | -1.94 | 7.48 / 8.61 | 100.0% / 99.8% |
-| INTC | 合约跨平台 | bybit / futures / INTCUSDT ↔ gateio / futures / INTC_USDT | -1.79 | -1.87 | 7.97 / 8.52 | 100.0% / 100.0% |
-| INTC | 本所现货—合约 | okx / futures / INTC-USDT-SWAP ↔ okx / spot / XINTC-USDT | 3.28 | 3.28 | 22.45 / 21.81 | 99.6% / 92.5% |
-| NVDA | 合约跨平台 | bybit / futures / NVDAUSDT ↔ gateio / futures / NVDA_USDT | -3.95 | -3.16 | 8.57 / 8.62 | 100.0% / 100.0% |
-| NVDA | 合约跨平台 | binance / futures / NVDAUSDT ↔ gateio / futures / NVDA_USDT | -4.52 | -2.67 | 8.90 / 7.85 | 100.0% / 100.0% |
-| NVDA | 本所现货—合约 | okx / futures / NVDA-USDT-SWAP ↔ okx / spot / XNVDA-USDT | 2.82 | 3.12 | 17.48 / 12.43 | 99.8% / 97.3% |
-| TSLA | 合约跨平台 | gateio / futures / TSLA_USDT ↔ okx / futures / TSLA-USDT-SWAP | 0.25 | 0.00 | 6.46 / 7.04 | 100.0% / 99.8% |
-| TSLA | 合约跨平台 | bybit / futures / TSLAUSDT ↔ gateio / futures / TSLA_USDT | -0.28 | -0.26 | 6.82 / 6.96 | 100.0% / 99.7% |
-| TSLA | 本所现货—合约 | okx / futures / TSLA-USDT-SWAP ↔ okx / spot / XTSLA-USDT | 4.70 | 5.20 | 16.26 / 12.50 | 95.0% / 72.0% |
-| AAPL | 合约跨平台 | binance / futures / AAPLUSDT ↔ gateio / futures / AAPL_USDT | 6.89 | 6.42 | 11.73 / 10.28 | 100.0% / 99.6% |
-| AAPL | 合约跨平台 | bitget / futures / AAPLUSDT ↔ gateio / futures / AAPL_USDT | 5.00 | 4.45 | 9.76 / 8.50 | 100.0% / 97.1% |
-| AAPL | 本所现货—合约 | okx / futures / AAPL-USDT-SWAP ↔ okx / spot / XAAPL-USDT | 0.28 | 1.68 | 13.30 / 10.67 | 86.8% / 62.9% |
+| SNDK | 合约跨平台 | bitget / futures / SNDKUSDT ↔ bybit / futures / SNDKUSDT | 69999.08 | 69990.65 | 70037.09 / 70027.27 | 100.0% / 99.4% |
+| SNDK | 合约跨平台 | binance / futures / SNDKUSDT ↔ bybit / futures / SNDKUSDT | 69992.47 | 69989.96 | 70025.60 / 70021.49 | 100.0% / 99.1% |
+| SNDK | 本所现货—合约 | okx / futures / SNDK-USDT-SWAP ↔ okx / spot / XSNDK-USDT | -1.92 | -2.06 | 18.02 / 17.14 | 99.9% / 95.5% |
+| SPCX | 合约跨平台 | binance / futures / SPCXUSDT ↔ bybit / futures / SPCXUSDT | -0.71 | -0.76 | 9.09 / 8.72 | 100.0% / 100.0% |
+| SPCX | 合约跨平台 | binance / futures / SPCXUSDT ↔ gateio / futures / SPCX_USDT | -2.18 | -2.24 | 8.55 / 8.46 | 100.0% / 100.0% |
+| SPCX | 本所现货—合约 | okx / futures / SPCX-USDT-SWAP ↔ okx / spot / XSPCX-USDT | 3.82 | 3.80 | 14.18 / 11.38 | 99.4% / 95.9% |
+| MU | 合约跨平台 | bitget / futures / MUUSDT ↔ gateio / futures / MU_USDT | -2.98 | -2.73 | 7.29 / 6.93 | 100.0% / 100.0% |
+| MU | 合约跨平台 | bybit / futures / MUUSDT ↔ gateio / futures / MU_USDT | -1.84 | -2.11 | 6.48 / 6.34 | 100.0% / 100.0% |
+| MU | 本所现货—合约 | okx / futures / MU-USDT-SWAP ↔ okx / spot / XMU-USDT | 5.15 | 5.42 | 18.69 / 15.81 | 99.9% / 92.2% |
+| CRCL | 合约跨平台 | bybit / futures / CRCLUSDT ↔ gateio / futures / CRCL_USDT | -1.89 | -2.74 | 9.33 / 10.35 | 100.0% / 100.0% |
+| CRCL | 合约跨平台 | binance / futures / CRCLUSDT ↔ gateio / futures / CRCL_USDT | -2.60 | -2.05 | 9.66 / 10.35 | 100.0% / 100.0% |
+| CRCL | 本所现货—合约 | okx / futures / CRCL-USDT-SWAP ↔ okx / spot / XCRCL-USDT | -1.96 | -2.04 | 16.97 / 16.01 | 99.9% / 97.8% |
+| MSTR | 合约跨平台 | bybit / futures / MSTRUSDT ↔ gateio / futures / MSTR_USDT | -3.14 | -2.42 | 11.00 / 11.40 | 100.0% / 100.0% |
+| MSTR | 合约跨平台 | binance / futures / MSTRUSDT ↔ gateio / futures / MSTR_USDT | -2.48 | -2.19 | 10.03 / 11.22 | 100.0% / 100.0% |
+| MSTR | 本所现货—合约 | okx / futures / MSTR-USDT-SWAP ↔ okx / spot / XMSTR-USDT | 3.47 | 3.12 | 13.33 / 16.19 | 99.9% / 98.9% |
+| INTC | 合约跨平台 | bitget / futures / INTCUSDT ↔ gateio / futures / INTC_USDT | -1.83 | -3.01 | 7.47 / 8.67 | 100.0% / 99.8% |
+| INTC | 合约跨平台 | bybit / futures / INTCUSDT ↔ gateio / futures / INTC_USDT | -1.79 | -1.88 | 8.03 / 8.55 | 100.0% / 100.0% |
+| INTC | 本所现货—合约 | okx / futures / INTC-USDT-SWAP ↔ okx / spot / XINTC-USDT | 3.42 | 3.45 | 22.40 / 21.11 | 99.5% / 92.3% |
+| NVDA | 合约跨平台 | bybit / futures / NVDAUSDT ↔ gateio / futures / NVDA_USDT | -3.97 | -3.38 | 8.58 / 8.72 | 100.0% / 100.0% |
+| NVDA | 合约跨平台 | binance / futures / NVDAUSDT ↔ gateio / futures / NVDA_USDT | -4.40 | -2.91 | 8.87 / 7.91 | 100.0% / 100.0% |
+| NVDA | 本所现货—合约 | okx / futures / NVDA-USDT-SWAP ↔ okx / spot / XNVDA-USDT | 3.28 | 3.40 | 17.37 / 12.47 | 99.8% / 98.1% |
+| TSLA | 合约跨平台 | gateio / futures / TSLA_USDT ↔ okx / futures / TSLA-USDT-SWAP | 0.00 | 0.00 | 6.40 / 7.04 | 100.0% / 99.8% |
+| TSLA | 合约跨平台 | bybit / futures / TSLAUSDT ↔ gateio / futures / TSLA_USDT | -0.28 | -0.27 | 6.80 / 6.97 | 100.0% / 99.8% |
+| TSLA | 本所现货—合约 | okx / futures / TSLA-USDT-SWAP ↔ okx / spot / XTSLA-USDT | 4.98 | 5.23 | 16.38 / 12.64 | 94.8% / 73.7% |
+| AAPL | 合约跨平台 | binance / futures / AAPLUSDT ↔ gateio / futures / AAPL_USDT | 6.83 | 6.48 | 11.65 / 10.32 | 100.0% / 99.6% |
+| AAPL | 合约跨平台 | bitget / futures / AAPLUSDT ↔ gateio / futures / AAPL_USDT | 4.82 | 4.38 | 9.72 / 8.50 | 100.0% / 97.7% |
+| AAPL | 本所现货—合约 | okx / futures / AAPL-USDT-SWAP ↔ okx / spot / XAAPL-USDT | 0.00 | 1.39 | 13.24 / 10.58 | 87.2% / 64.4% |
 
 ## 可比配对的整体特征
 
-- 跨平台合约：90 组配对同时达到两类时段的描述性门槛，其中 48 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 2.06 bps 变为非常规盘 2.03 bps；这是本窗口的描述性观察，不是显著性或因果结论。
-- 同平台现货—合约：8 组配对同时达到两类时段的描述性门槛，其中 4 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 5.08 bps 变为非常规盘 4.87 bps；这是本窗口的描述性观察，不是显著性或因果结论。
+- 跨平台合约：90 组配对同时达到两类时段的描述性门槛，其中 50 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 2.05 bps 变为非常规盘 2.02 bps；这是本窗口的描述性观察，不是显著性或因果结论。
+- 同平台现货—合约：8 组配对同时达到两类时段的描述性门槛，其中 2 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 5.15 bps 变为非常规盘 5.01 bps；这是本窗口的描述性观察，不是显著性或因果结论。
 
 ## 资金费率的交易时段对比
 
@@ -70,46 +70,46 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 
 | 标的 | 平台/合约 | 常规盘8h等效中位数 % | 非常规盘8h等效中位数 % | 覆盖率 常规/非常规 |
 | --- | --- | ---: | ---: | --- |
-| AAPL | binance / futures / AAPLUSDT | 0.00000 | 0.00000 | 95.9% / 98.0% |
+| AAPL | binance / futures / AAPLUSDT | 0.00000 | 0.00000 | 96.1% / 98.0% |
 | AAPL | bitget / futures / AAPLUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | AAPL | bybit / futures / AAPLUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | AAPL | gateio / futures / AAPL_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | AAPL | okx / futures / AAPL-USDT-SWAP | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| CRCL | binance / futures / CRCLUSDT | 0.00513 | 0.00000 | 100.0% / 99.2% |
-| CRCL | bitget / futures / CRCLUSDT | 0.01070 | 0.00000 | 100.0% / 99.2% |
+| CRCL | binance / futures / CRCLUSDT | 0.00620 | 0.00000 | 100.0% / 99.2% |
+| CRCL | bitget / futures / CRCLUSDT | 0.01200 | 0.00020 | 100.0% / 99.2% |
 | CRCL | bybit / futures / CRCLUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | CRCL | gateio / futures / CRCL_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| CRCL | okx / futures / CRCL-USDT-SWAP | 0.00029 | 0.00000 | 100.0% / 99.2% |
+| CRCL | okx / futures / CRCL-USDT-SWAP | 0.00044 | 0.00000 | 100.0% / 99.2% |
 | INTC | binance / futures / INTCUSDT | 0.00599 | 0.00000 | 100.0% / 99.2% |
-| INTC | bitget / futures / INTCUSDT | 0.00410 | 0.00000 | 100.0% / 99.2% |
+| INTC | bitget / futures / INTCUSDT | 0.00165 | 0.00000 | 100.0% / 99.2% |
 | INTC | bybit / futures / INTCUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | INTC | gateio / futures / INTC_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| INTC | okx / futures / INTC-USDT-SWAP | 0.00268 | 0.00000 | 100.0% / 99.2% |
-| MSTR | binance / futures / MSTRUSDT | 0.00684 | 0.00000 | 100.0% / 99.2% |
-| MSTR | bitget / futures / MSTRUSDT | 0.01040 | 0.00000 | 100.0% / 99.2% |
+| INTC | okx / futures / INTC-USDT-SWAP | 0.00242 | 0.00000 | 100.0% / 99.2% |
+| MSTR | binance / futures / MSTRUSDT | 0.00574 | 0.00000 | 100.0% / 99.2% |
+| MSTR | bitget / futures / MSTRUSDT | 0.00970 | 0.00000 | 100.0% / 99.2% |
 | MSTR | bybit / futures / MSTRUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | MSTR | gateio / futures / MSTR_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | MSTR | okx / futures / MSTR-USDT-SWAP | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| MU | binance / futures / MUUSDT | 0.01489 | 0.00000 | 100.0% / 99.2% |
+| MU | binance / futures / MUUSDT | 0.01388 | 0.00000 | 100.0% / 99.2% |
 | MU | bitget / futures / MUUSDT | 0.00820 | 0.00000 | 100.0% / 99.2% |
-| MU | bybit / futures / MUUSDT | 0.00352 | 0.00000 | 100.0% / 99.2% |
+| MU | bybit / futures / MUUSDT | 0.00276 | 0.00000 | 100.0% / 99.2% |
 | MU | gateio / futures / MU_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| MU | okx / futures / MU-USDT-SWAP | 0.00343 | 0.00000 | 100.0% / 99.2% |
+| MU | okx / futures / MU-USDT-SWAP | 0.00291 | 0.00000 | 100.0% / 99.2% |
 | NVDA | binance / futures / NVDAUSDT | 0.01562 | 0.00000 | 100.0% / 99.2% |
-| NVDA | bitget / futures / NVDAUSDT | 0.02140 | 0.00320 | 100.0% / 99.2% |
-| NVDA | bybit / futures / NVDAUSDT | 0.01544 | 0.00195 | 100.0% / 99.2% |
+| NVDA | bitget / futures / NVDAUSDT | 0.02140 | 0.00620 | 100.0% / 99.2% |
+| NVDA | bybit / futures / NVDAUSDT | 0.01544 | 0.00000 | 100.0% / 99.2% |
 | NVDA | gateio / futures / NVDA_USDT | 0.00590 | 0.00000 | 100.0% / 99.2% |
-| NVDA | okx / futures / NVDA-USDT-SWAP | 0.01034 | 0.00317 | 100.0% / 99.2% |
-| SKHY | binance / futures / SKHYUSDT | 0.00000 | 0.00000 | 100.0% / 98.5% |
+| NVDA | okx / futures / NVDA-USDT-SWAP | 0.00976 | 0.00329 | 100.0% / 99.2% |
+| SKHY | binance / futures / SKHYUSDT | 0.00000 | 0.00000 | 100.0% / 97.1% |
 | SKHY | bitget / futures / SKHYUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | SKHY | bybit / futures / SKHYUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | SKHY | gateio / futures / SKHY_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | SKHY | okx / futures / SKHY-USDT-SWAP | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| SNDK | binance / futures / SNDKUSDT | 0.01260 | 0.00000 | 100.0% / 99.2% |
-| SNDK | bitget / futures / SNDKUSDT | 0.01780 | 0.00740 | 100.0% / 99.2% |
-| SNDK | bybit / futures / SNDKUSDT | 0.00644 | 0.00000 | 100.0% / 99.2% |
+| SNDK | binance / futures / SNDKUSDT | 0.00884 | 0.00000 | 100.0% / 99.2% |
+| SNDK | bitget / futures / SNDKUSDT | 0.01780 | 0.00780 | 100.0% / 99.2% |
+| SNDK | bybit / futures / SNDKUSDT | 0.00326 | 0.00000 | 100.0% / 99.2% |
 | SNDK | gateio / futures / SNDK_USDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
-| SNDK | okx / futures / SNDK-USDT-SWAP | 0.00095 | 0.00000 | 100.0% / 99.2% |
+| SNDK | okx / futures / SNDK-USDT-SWAP | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | SPCX | binance / futures / SPCXUSD1 | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | SPCX | binance / futures / SPCXUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
 | SPCX | bitget / futures / SPCXUSDT | 0.00000 | 0.00000 | 100.0% / 99.2% |
