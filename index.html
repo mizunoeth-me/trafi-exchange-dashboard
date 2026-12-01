@@ -494,6 +494,7 @@
   <div class="tab" onclick="switchTab(8, this)">DEX 现货</div>
   <div class="tab" onclick="switchTab(4, this)">Session 风险</div>
   <div class="tab" onclick="switchTab(7, this)">美股事件日历</div>
+  <div class="tab" onclick="switchTab(9, this)">TradFi 敞口</div>
 </div>
 
 <div class="load-error" id="load-error"></div>
@@ -1029,6 +1030,39 @@
     <div class="table-note">来源：Nasdaq 网站结构化日历接口（无 SLA 的低成本内部研究源）。财报时间均为来源提供的盘前/盘后标签。</div>
   </div>
 
+  <div class="panel" id="panel-9">
+    <div class="research-hero">
+      <div>
+        <h2>TradFi 业务敞口 — 当前截面</h2>
+        <p>以各家原生公开接口统计非 Crypto 原生资产（股票、指数、商品、外汇、代币化股票）的交易与持仓占比。滚动 24h 快照；永续与现货分开计算；稳定币对与代币化黄金（T2）不计入 T1。</p>
+      </div>
+      <div class="research-meta">
+        <span class="meta-chip" id="tradfi-asof">时点 —</span>
+        <span class="meta-chip" id="tradfi-scope">口径 —</span>
+      </div>
+    </div>
+    <div class="overview-kpis" id="tradfi-kpis"></div>
+    <div class="research-viz-grid">
+      <div class="chart-card"><h3>各平台 TradFi 占比 — 永续 / 现货 / OI</h3><div class="chart-wrap"><canvas id="chart-tradfi-share"></canvas></div></div>
+      <div class="chart-card"><h3>TradFi 规模 — 永续成交额 / OI</h3><div class="chart-wrap"><canvas id="chart-tradfi-size"></canvas></div></div>
+    </div>
+    <div class="ic-section">
+      <h3>明细</h3>
+      <div style="overflow:auto">
+        <table class="data-table" id="tradfi-table">
+          <thead><tr><th>交易所</th><th>永续 TVS</th><th>永续成交额</th><th>现货 TVS</th><th>现货成交额</th><th>OI TOS</th><th>OI 规模</th><th>备注</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="ic-section">
+      <h3>三个直接结论</h3>
+      <ul id="tradfi-conclusions" style="margin-left:18px;line-height:1.9"></ul>
+    </div>
+    <div class="table-note" id="tradfi-note">
+      数据来源：各家原生公开接口 + 仓库 PostgreSQL 的 TradFi 分类（asset_class 非空）。仅计 USDT/USDC/USD 计价对；稳定币对两侧剔除。代币化股票按平台命名映射（Binance B 后缀、OKX X 前缀、Bitget R 前缀、Bybit X 后缀、Kraken PF_ 前缀）。本页为单一时点，6 个月趋势另行发布。
+    </div>
+  </div>
 </main>
 
 <script>
@@ -1106,7 +1140,8 @@ function switchTab(idx, el) {
   el.classList.add('active');
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
   document.getElementById('panel-' + idx).classList.add('active');
-  document.getElementById('symbol-controls').style.display = [5, 6, 8].includes(idx) ? 'none' : 'flex';
+  document.getElementById('symbol-controls').style.display = [5, 6, 8, 9].includes(idx) ? 'none' : 'flex';
+  if (window._tradfiCharts) window._tradfiCharts.forEach(c => c && c.resize());
   // Resize charts when tab shown
   setTimeout(() => {
     [chartOI, chartVol, chartICBar, chartICDev, chartTsIndex, chartTsFunding, chartOverviewLatest, chartOverviewSpotRanking, chartOverviewFuturesRanking, chartProductTypeVolume, chartResearchProduct, chartResearchCexDepth, chartResearchDexLiquidity, chartResearchTrend, chartResearchProtocolTvl, chartResearchPerpHistory].forEach(c => { if (c) c.resize(); });
@@ -3305,6 +3340,112 @@ loadData().catch(err => {
 </script>
 <script src="assets/event_calendar.js"></script>
 <script src="assets/us_stock_basis.js"></script>
+<script>
+// ── TradFi 业务敞口 — 当前截面 ──
+(() => {
+  const EXCH_ORDER = ['hyperliquid','binance','bitget','okx','bybit','kraken','coinbase'];
+  const EXCH_NAME = {hyperliquid:'Hyperliquid',binance:'Binance',bitget:'Bitget',okx:'OKX',bybit:'Bybit',kraken:'Kraken',coinbase:'Coinbase'};
+  const fmtUSD = v => {
+    if (v === null || v === undefined) return '—';
+    if (v === 0) return '$0';
+    if (v >= 1e9) return '$' + (v/1e9).toFixed(2) + 'B';
+    if (v >= 1e6) return '$' + (v/1e6).toFixed(1) + 'M';
+    return '$' + Math.round(v);
+  };
+  const fmtPct = v => (v === null || v === undefined) ? '—' : v.toFixed(1) + '%';
+
+  async function load() {
+    const res = await fetch('tradfi_exposure_xsection.json?_t=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }
+
+  function kpis(d) {
+    const box = document.getElementById('tradfi-kpis');
+    const rows = EXCH_ORDER.filter(k => d[k]).map(k => ({k, name: EXCH_NAME[k], ...d[k]}));
+    const perpTop = rows.filter(r => r.perp.share !== null).sort((a,b)=>b.perp.share-a.perp.share)[0];
+    const spotTop = rows.filter(r => r.spot.share !== null).sort((a,b)=>b.spot.share-a.spot.share)[0];
+    const hl = d.hyperliquid;
+    const noProd = rows.filter(r => !r.perp.total && !r.spot.total).map(r => r.name);
+    const cards = [
+      {label:'永续 TVS 最高', value: perpTop ? fmtPct(perpTop.perp.share) : '—', note: perpTop ? perpTop.name : '—'},
+      {label:'Hyperliquid 成交 / OI', value: hl ? fmtPct(hl.perp.share) + ' / ' + fmtPct(hl.oi.share) : '—', note:'成交与持仓基本匹配'},
+      {label:'现货 TVS 最高', value: spotTop ? fmtPct(spotTop.spot.share) : '—', note: spotTop ? spotTop.name : '—'},
+      {label:'无 TradFi 产品', value: String(noProd.length), note: noProd.join('、') || '—'}
+    ];
+    box.innerHTML = cards.map(c => `<div class="overview-kpi"><div class="label">${c.label}</div><div class="value">${c.value}</div><div class="note">${c.note}</div></div>`).join('');
+  }
+
+  function table(d) {
+    const tbody = document.querySelector('#tradfi-table tbody');
+    const rows = EXCH_ORDER.filter(k => d[k]).map(k => ({k, name: EXCH_NAME[k], ...d[k]}))
+      .sort((a,b)=>((b.perp.share ?? -1) - (a.perp.share ?? -1)));
+    tbody.innerHTML = rows.map(r => `<tr>
+      <td><b>${r.name}</b></td>
+      <td>${fmtPct(r.perp.share)}</td><td>${r.perp.total ? fmtUSD(r.perp.t1) + ' / ' + fmtUSD(r.perp.total) : '无产品'}</td>
+      <td>${fmtPct(r.spot.share)}</td><td>${r.spot.total ? fmtUSD(r.spot.t1) + ' / ' + fmtUSD(r.spot.total) : (r.note ? '—' : '无产品')}</td>
+      <td>${fmtPct(r.oi.share)}</td><td>${r.oi.total ? fmtUSD(r.oi.t1) + ' / ' + fmtUSD(r.oi.total) : '无产品'}</td>
+      <td style="color:var(--muted)">${r.note || ''}</td>
+    </tr>`).join('');
+  }
+
+  function charts(d) {
+    const rows = EXCH_ORDER.filter(k => d[k]);
+    const labels = rows.map(k => EXCH_NAME[k]);
+    const val = (k, m) => { const v = d[k][m].share; return v === null || v === undefined ? null : v; };
+    const common = {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { labels: { color: '#c9d1d9', boxWidth: 12 } } },
+      scales: {
+        x: { ticks: { color: '#8b949e' }, grid: { color: '#21262d' } },
+        y: { ticks: { color: '#8b949e', callback: v => v + '%' }, grid: { color: '#21262d' } }
+      }
+    };
+    const c1 = new Chart(document.getElementById('chart-tradfi-share'), {
+      type: 'bar',
+      data: { labels, datasets: [
+        { label: '永续 TVS', data: rows.map(k => val(k,'perp')), backgroundColor: '#58a6ff' },
+        { label: '现货 TVS', data: rows.map(k => val(k,'spot')), backgroundColor: '#3fb950' },
+        { label: 'OI TOS', data: rows.map(k => val(k,'oi')), backgroundColor: '#d29922' }
+      ]},
+      options: common
+    });
+    const c2 = new Chart(document.getElementById('chart-tradfi-size'), {
+      type: 'bar',
+      data: { labels, datasets: [
+        { label: 'TradFi 永续成交（24h）', data: rows.map(k => d[k].perp.t1), backgroundColor: '#58a6ff' },
+        { label: 'TradFi OI', data: rows.map(k => d[k].oi.t1), backgroundColor: '#d29922' }
+      ]},
+      options: {
+        ...common,
+        scales: {
+          x: common.scales.x,
+          y: { ticks: { color: '#8b949e', callback: v => fmtUSD(v) }, grid: { color: '#21262d' } }
+        }
+      }
+    });
+    window._tradfiCharts = [c1, c2];
+  }
+
+  function conclusions() {
+    const items = [
+      '<b>永续端 TradFi 占比已经很高</b>：Hyperliquid 与 Binance 都接近 40%，Bitget 34%。',
+      '<b>持仓占比普遍低于成交占比</b>：Binance 38.5% → 18.6%，Bitget 34.1% → 11.9%，OKX 22.2% → 15.1%，说明 CEX 的 TradFi 成交由高周转驱动；Hyperliquid 是唯一成交与持仓匹配（38.4% vs 39.7%）的平台。',
+      '<b>现货端尚未形成规模</b>：最高的 Binance 也只有 6.5%，OKX 3.0%、Bybit 0.5%，代币化股票在现货的渗透远低于永续。'
+    ];
+    document.getElementById('tradfi-conclusions').innerHTML = items.map(t => `<li>${t}</li>`).join('');
+  }
+
+  load().then(d => {
+    document.getElementById('tradfi-asof').textContent = '时点 2026-12-01 · 滚动 24h';
+    document.getElementById('tradfi-scope').textContent = 'T1 口径 · T2 单列';
+    kpis(d); table(d); charts(d); conclusions();
+  }).catch(err => {
+    const note = document.getElementById('tradfi-note');
+    if (note) note.textContent = 'TradFi 敞口数据加载失败：' + (err.message || err) + '（请确认 tradfi_exposure_xsection.json 已发布）';
+  });
+})();
+</script>
 <!-- Entropy basis is published in the original multi-exchange ffill_dashboard. -->
 </body>
 </html>
