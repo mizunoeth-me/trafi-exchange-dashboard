@@ -26,8 +26,8 @@ SPCX,hyperliquid|futures|xyz:SPCX,8640,8638,8640,0.9997685185185186,179359560000
 SPCX,lighter|futures|SPCX,8640,8640,8640,1.0,1793595600000,1796187300000,720,0.005475,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,aster|futures|SPCXUSD1,8640,7356,8640,0.8513888888888889,1793595600000,1796187300000,90,0.00269712,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,aster|futures|SPCXUSDT,8640,5017,8640,0.5806712962962963,1793595600000,1796187300000,90,0.00476357,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SPCX,binance|futures|SPCXUSD1,8352,6747,8640,0.7809027777777777,1793595600000,1796100900000,90,0.00292401,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SPCX,binance|futures|SPCXUSDT,8352,8352,8640,0.9666666666666667,1793595600000,1796100900000,90,0.00435039,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SPCX,binance|futures|SPCXUSD1,8640,6966,8640,0.80625,1793595600000,1796187300000,90,0.00292401,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SPCX,binance|futures|SPCXUSDT,8640,8640,8640,1.0,1793595600000,1796187300000,90,0.00435039,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,bybit|futures|SPCXUSDT,8640,8638,8640,0.9997685185185186,1793595600000,1796187300000,90,0.0012839,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,gateio|spot|MUG_USDT,8640,7611,8640,0.8809027777777778,1793595600000,1796187300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MU,okx|spot|XMU-USDT,8640,8188,8640,0.9476851851851852,1793595600000,1796187300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
