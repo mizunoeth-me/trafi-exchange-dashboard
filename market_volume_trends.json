@@ -5,11 +5,6 @@
     "spot": {
       "backpack": [
         {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 58454.58,
-          "pair_count": 5
-        },
-        {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 62242.86,
           "pair_count": 5
@@ -143,14 +138,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 627268.86,
           "pair_count": 5
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 533484.92,
+          "pair_count": 5
         }
       ],
       "binance": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 383332240.19,
-          "pair_count": 127
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 280105824.51,
@@ -285,14 +280,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 817526864.97,
           "pair_count": 135
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 261166223.21,
+          "pair_count": 136
         }
       ],
       "bitget": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 65377242.99,
-          "pair_count": 3101
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 51690346.68,
@@ -427,14 +422,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 118748567.11,
           "pair_count": 3088
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 106183033.46,
+          "pair_count": 3093
         }
       ],
       "bybit": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 14017211.99,
-          "pair_count": 12
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 9888407.53,
@@ -569,14 +564,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 39214381.61,
           "pair_count": 12
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 34728318.73,
+          "pair_count": 12
         }
       ],
       "gateio": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 25340521.87,
-          "pair_count": 269
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 18439341.75,
@@ -711,14 +706,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 84353037.53,
           "pair_count": 283
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 32405672.95,
+          "pair_count": 289
         }
       ],
       "okx": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 77486866.56,
-          "pair_count": 233
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 52410319.5,
@@ -853,16 +848,16 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 151182954.54,
           "pair_count": 241
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 76001441.08,
+          "pair_count": 242
         }
       ]
     },
     "futures": {
       "aster": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 163481940.87,
-          "pair_count": 147
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 130592887.43,
@@ -997,14 +992,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 1068143501.52,
           "pair_count": 152
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 442467553.58,
+          "pair_count": 152
         }
       ],
       "backpack": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 7670288.98,
-          "pair_count": 19
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 7518780.36,
@@ -1139,14 +1134,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 33001495.9,
           "pair_count": 19
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 9032884.32,
+          "pair_count": 19
         }
       ],
       "binance": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 5878680662.24,
-          "pair_count": 246
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 4055318588.88,
@@ -1281,14 +1276,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 19670119.61,
           "pair_count": 6
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 6287613856.39,
+          "pair_count": 251
         }
       ],
       "bitget": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 1329125377.71,
-          "pair_count": 428
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 910147155.9,
@@ -1423,14 +1418,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 3861243951.22,
           "pair_count": 450
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 1522499554.82,
+          "pair_count": 450
         }
       ],
       "bybit": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 1028003056.94,
-          "pair_count": 317
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 708516902.4,
@@ -1565,14 +1560,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 2552224199.05,
           "pair_count": 325
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 1048652457.75,
+          "pair_count": 330
         }
       ],
       "gateio": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 613694712.0,
-          "pair_count": 493
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 438028797.0,
@@ -1707,14 +1702,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 2340447402.0,
           "pair_count": 505
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 943938288.0,
+          "pair_count": 505
         }
       ],
       "hyperliquid": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 1174593645.29,
-          "pair_count": 161
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 806692570.83,
@@ -1849,14 +1844,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 4159034270.26,
           "pair_count": 166
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 1181023784.93,
+          "pair_count": 166
         }
       ],
       "lighter": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 236708499.57,
-          "pair_count": 88
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 183112652.27,
@@ -1991,14 +1986,14 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 396791592.74,
           "pair_count": 87
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 180300605.23,
+          "pair_count": 87
         }
       ],
       "okx": [
-        {
-          "timestamp": "2026-11-22T01:00:00+00:00",
-          "volume_24h": 1302827590.97,
-          "pair_count": 242
-        },
         {
           "timestamp": "2026-11-22T13:00:00+00:00",
           "volume_24h": 953325738.77,
@@ -2138,6 +2133,11 @@
           "timestamp": "2026-12-05T13:00:00+00:00",
           "volume_24h": 5502258007.48,
           "pair_count": 354
+        },
+        {
+          "timestamp": "2026-12-06T01:00:00+00:00",
+          "volume_24h": 1596011262.82,
+          "pair_count": 354
         }
       ]
     }
@@ -2146,97 +2146,97 @@
     "spot": [
       {
         "exchange": "binance",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 817526864.97,
-        "pair_count": 135
-      },
-      {
-        "exchange": "okx",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 151182954.54,
-        "pair_count": 241
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 261166223.21,
+        "pair_count": 136
       },
       {
         "exchange": "bitget",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 118748567.11,
-        "pair_count": 3088
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 106183033.46,
+        "pair_count": 3093
       },
       {
-        "exchange": "gateio",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 84353037.53,
-        "pair_count": 283
+        "exchange": "okx",
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 76001441.08,
+        "pair_count": 242
       },
       {
         "exchange": "bybit",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 39214381.61,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 34728318.73,
         "pair_count": 12
       },
       {
+        "exchange": "gateio",
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 32405672.95,
+        "pair_count": 289
+      },
+      {
         "exchange": "backpack",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 627268.86,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 533484.92,
         "pair_count": 5
       }
     ],
     "futures": [
       {
+        "exchange": "binance",
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 6287613856.39,
+        "pair_count": 251
+      },
+      {
         "exchange": "okx",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 5502258007.48,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 1596011262.82,
         "pair_count": 354
       },
       {
-        "exchange": "hyperliquid",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 4159034270.26,
-        "pair_count": 166
-      },
-      {
         "exchange": "bitget",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 3861243951.22,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 1522499554.82,
         "pair_count": 450
       },
       {
+        "exchange": "hyperliquid",
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 1181023784.93,
+        "pair_count": 166
+      },
+      {
         "exchange": "bybit",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 2552224199.05,
-        "pair_count": 325
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 1048652457.75,
+        "pair_count": 330
       },
       {
         "exchange": "gateio",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 2340447402.0,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 943938288.0,
         "pair_count": 505
       },
       {
         "exchange": "aster",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 1068143501.52,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 442467553.58,
         "pair_count": 152
       },
       {
         "exchange": "lighter",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 396791592.74,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 180300605.23,
         "pair_count": 87
       },
       {
         "exchange": "backpack",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 33001495.9,
+        "timestamp": "2026-12-06T01:00:00+00:00",
+        "volume_24h": 9032884.32,
         "pair_count": 19
-      },
-      {
-        "exchange": "binance",
-        "timestamp": "2026-12-05T13:00:00+00:00",
-        "volume_24h": 19670119.61,
-        "pair_count": 6
       }
     ]
   },
-  "ts": "2026-12-05T13:05:09.721301+00:00"
+  "ts": "2026-12-06T01:04:55.007349+00:00"
 }
