@@ -40,7 +40,7 @@ MU,hyperliquid|futures|xyz:MU,8640,8639,8640,0.9998842592592593,1793854800000,17
 MU,lighter|futures|MU,8640,8622,8640,0.9979166666666667,1793854800000,1796446500000,720,0.011157,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,aster|futures|MUUSD1,8640,8639,8640,0.9998842592592593,1793854800000,1796446500000,90,0.0003729599999999999,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,aster|futures|MUUSDT,8640,4843,8640,0.5605324074074074,1793854800000,1796446500000,90,0.00352484,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-MU,binance|futures|MUUSDT,8352,8352,8640,0.9666666666666667,1793854800000,1796360100000,90,0.00687028,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+MU,binance|futures|MUUSDT,8640,8640,8640,1.0,1793854800000,1796446500000,90,0.00687028,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,bybit|futures|MUUSDT,8640,8640,8640,1.0,1793854800000,1796446500000,90,0.0031974200000000003,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 CRCL,gateio|spot|CRCLG_USDT,8640,5985,8640,0.6927083333333334,1793854800000,1796446500000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 CRCL,gateio|spot|CRCLX_USDT,8640,7168,8640,0.8296296296296296,1793854800000,1796446500000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
