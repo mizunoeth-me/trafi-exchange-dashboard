@@ -1,6 +1,6 @@
 # 美股 Top10 基差与资金费率分析
 
-生成时间：2026-12-08T14:12:37.587289+00:00
+生成时间：2026-12-09T02:41:57.558752+00:00
 研究窗口：2026-11-08T05:00:00+00:00 至 2026-12-08T05:00:00+00:00（右端不含）。
 
 ## 样本与口径
@@ -30,13 +30,13 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 | --- | --- | --- | ---: | ---: | --- | --- |
 | SNDK | 合约跨平台 | aster / futures / SNDKUSDT ↔ bybit / futures / SNDKUSDT | 17.65 | 11.08 | 70192.31 / 70124.89 | 85.6% / 65.3% |
 | SNDK | 合约跨平台 | bitget / futures / SNDKUSDT ↔ bybit / futures / SNDKUSDT | 2.18 | 2.22 | 70027.10 / 70024.50 | 100.0% / 99.4% |
-| SNDK | 本所现货—合约 | okx / futures / SNDK-USDT-SWAP ↔ okx / spot / XSNDK-USDT | 2.14 | 0.00 | 18.42 / 18.77 | 94.8% / 92.9% |
+| SNDK | 本所现货—合约 | okx / futures / SNDK-USDT-SWAP ↔ okx / spot / XSNDK-USDT | 2.47 | 1.11 | 18.76 / 18.98 | 99.9% / 95.8% |
 | SPCX | 合约跨平台 | aster / futures / SPCXUSD1 ↔ binance / futures / SPCXUSD1 | -7.37 | -5.57 | 23.67 / 23.37 | 96.7% / 68.2% |
 | SPCX | 合约跨平台 | aster / futures / SPCXUSDT ↔ gateio / futures / SPCX_USDT | 0.00 | 0.00 | 23.71 / 18.22 | 85.9% / 49.7% |
 | SPCX | 本所现货—合约 | okx / futures / SPCX-USDT-SWAP ↔ okx / spot / XSPCX-USDT | 4.29 | 4.43 | 13.73 / 11.59 | 99.5% / 96.4% |
 | MU | 合约跨平台 | aster / futures / MUUSDT ↔ bitget / futures / MUUSDT | 2.14 | 2.78 | 35.36 / 30.02 | 74.7% / 47.9% |
 | MU | 合约跨平台 | aster / futures / MUUSDT ↔ gateio / futures / MU_USDT | -0.94 | -0.14 | 36.83 / 29.70 | 74.7% / 47.9% |
-| MU | 本所现货—合约 | okx / futures / MU-USDT-SWAP ↔ okx / spot / XMU-USDT | 6.56 | 6.85 | 19.92 / 17.07 | 94.5% / 90.3% |
+| MU | 本所现货—合约 | okx / futures / MU-USDT-SWAP ↔ okx / spot / XMU-USDT | 6.73 | 6.94 | 19.86 / 17.11 | 99.5% / 93.2% |
 | CRCL | 合约跨平台 | aster / futures / CRCLUSDT ↔ gateio / futures / CRCL_USDT | -2.16 | -2.31 | 33.06 / 24.33 | 86.2% / 57.5% |
 | CRCL | 合约跨平台 | aster / futures / CRCLUSDT ↔ bitget / futures / CRCLUSDT | 0.00 | 0.00 | 32.18 / 23.62 | 86.2% / 57.5% |
 | CRCL | 本所现货—合约 | okx / futures / CRCL-USDT-SWAP ↔ okx / spot / XCRCL-USDT | 0.00 | 0.00 | 12.01 / 12.99 | 99.8% / 98.6% |
@@ -45,7 +45,7 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 | MSTR | 本所现货—合约 | okx / futures / MSTR-USDT-SWAP ↔ okx / spot / XMSTR-USDT | 4.54 | 3.76 | 14.82 / 18.00 | 99.9% / 99.3% |
 | NVDA | 合约跨平台 | aster / futures / NVDAUSDT ↔ bybit / futures / NVDAUSDT | 2.63 | 3.08 | 20.60 / 16.71 | 95.6% / 83.2% |
 | NVDA | 合约跨平台 | aster / futures / NVDAUSDT ↔ gateio / futures / NVDA_USDT | -1.99 | 0.00 | 20.21 / 16.48 | 95.6% / 83.2% |
-| NVDA | 本所现货—合约 | okx / futures / NVDA-USDT-SWAP ↔ okx / spot / XNVDA-USDT | 3.96 | 4.99 | 17.22 / 13.21 | 94.9% / 96.5% |
+| NVDA | 本所现货—合约 | okx / futures / NVDA-USDT-SWAP ↔ okx / spot / XNVDA-USDT | 3.97 | 5.00 | 16.88 / 13.05 | 100.0% / 99.4% |
 | INTC | 合约跨平台 | aster / futures / INTCUSDT ↔ bybit / futures / INTCUSDT | 0.00 | 0.00 | 32.63 / 21.71 | 78.3% / 46.4% |
 | INTC | 合约跨平台 | aster / futures / INTCUSDT ↔ gateio / futures / INTC_USDT | -1.70 | -1.75 | 32.31 / 21.71 | 78.3% / 46.4% |
 | INTC | 本所现货—合约 | okx / futures / INTC-USDT-SWAP ↔ okx / spot / XINTC-USDT | 6.91 | 7.00 | 18.94 / 18.27 | 99.5% / 91.7% |
@@ -59,7 +59,7 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 ## 可比配对的整体特征
 
 - 跨平台合约：103 组配对同时达到两类时段的描述性门槛，其中 58 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 2.27 bps 变为非常规盘 2.25 bps；这是本窗口的描述性观察，不是显著性或因果结论。
-- 同平台现货—合约：8 组配对同时达到两类时段的描述性门槛，其中 2 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 5.83 bps 变为非常规盘 5.89 bps；这是本窗口的描述性观察，不是显著性或因果结论。
+- 同平台现货—合约：8 组配对同时达到两类时段的描述性门槛，其中 2 组在非常规盘的绝对基差中位数更大。逐配对等权中位数由常规盘 5.83 bps 变为非常规盘 5.93 bps；这是本窗口的描述性观察，不是显著性或因果结论。
 
 ## 资金费率的交易时段对比
 
