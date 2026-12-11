@@ -65,7 +65,7 @@ SKHY,bitget|spot|RSKHYUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,
 SKHY,okx|futures|SKHY-USDT-SWAP,8640,8640,8640,1.0,1794286800000,1796878500000,90,-0.010436659582246901,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,gateio|futures|SKHY_USDT,8640,8640,8640,1.0,1794286800000,1796878500000,90,-0.0039393,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,bitget|futures|SKHYUSDT,8640,8640,8640,1.0,1794286800000,1796878500000,90,0.0056949999999999995,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
-SKHY,lighter|futures|SKHY,8352,8075,8640,0.9346064814814815,1794286800000,1796792100000,720,-0.000978,720,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
+SKHY,lighter|futures|SKHY,8640,8363,8640,0.9679398148148148,1794286800000,1796878500000,720,-0.000978,720,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,aster|futures|SKHYUSDT,8640,5252,8640,0.6078703703703704,1794286800000,1796878500000,94,0.00389738,92,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,binance|futures|SKHYUSDT,8640,8640,8640,1.0,1794286800000,1796878500000,95,-0.00641984,92,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,bybit|futures|SKHYUSDT,8640,8640,8640,1.0,1794286800000,1796878500000,90,-0.00244832,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
@@ -94,7 +94,7 @@ NVDA,okx|futures|NVDA-USDT-SWAP,8640,8640,8640,1.0,1794286800000,1796878500000,9
 NVDA,gateio|futures|NVDA_USDT,8640,8640,8640,1.0,1794286800000,1796878500000,90,0.0091279,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,bitget|futures|NVDAUSDT,8640,8640,8640,1.0,1794286800000,1796878500000,90,0.015242,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,hyperliquid|futures|xyz:NVDA,8640,8640,8640,1.0,1794286800000,1796878500000,720,0.0107096567,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-NVDA,lighter|futures|NVDA,8500,8500,8640,0.9837962962962963,1794286800000,1796836500000,720,0.014794,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+NVDA,lighter|futures|NVDA,8640,8640,8640,1.0,1794286800000,1796878500000,720,0.014794,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,aster|futures|NVDAUSDT,8640,7580,8640,0.8773148148148148,1794286800000,1796878500000,94,0.01600613,92,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,binance|futures|NVDAUSDT,8640,8640,8640,1.0,1794286800000,1796878500000,95,0.01043209,92,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,bybit|futures|NVDAUSDT,8640,8640,8640,1.0,1794286800000,1796878500000,90,0.01311943,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
