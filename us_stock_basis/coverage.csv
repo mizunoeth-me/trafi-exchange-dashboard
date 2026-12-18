@@ -5,12 +5,12 @@ SNDK,binance|spot|SNDKBUSDT,8472,8453,8640,0.9783564814814815,1794891600000,1797
 SNDK,bitget|spot|RSNDKUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 SNDK,okx|futures|SNDK-USDT-SWAP,8640,8606,8640,0.9960648148148148,1794891600000,1797483300000,90,0.0035112793039108,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SNDK,gateio|futures|SNDK_USDT,8640,8547,8640,0.9892361111111111,1794891600000,1797483300000,90,0.0005404,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SNDK,bitget|futures|SNDKUSDT,8352,8339,8640,0.9651620370370371,1794891600000,1797396900000,90,0.007193000000000001,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SNDK,bitget|futures|SNDKUSDT,8640,8627,8640,0.9984953703703704,1794891600000,1797483300000,90,0.007193000000000001,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SNDK,hyperliquid|futures|xyz:SNDK,8640,8591,8640,0.9943287037037037,1794891600000,1797483300000,720,0.0054142297,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SNDK,lighter|futures|SNDK,8640,481,8640,0.055671296296296295,1794891600000,1797483300000,670,0.002715,669,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SNDK,aster|futures|SNDKUSD1,8640,8493,8640,0.9829861111111111,1794891600000,1797483300000,90,0.00223814,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SNDK,aster|futures|SNDKUSDT,8640,6509,8640,0.7533564814814815,1794891600000,1797483300000,90,0.01218799,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SNDK,binance|futures|SNDKUSDT,8352,8332,8640,0.9643518518518519,1794891600000,1797396900000,87,0.00381238,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SNDK,binance|futures|SNDKUSDT,8640,8620,8640,0.9976851851851852,1794891600000,1797483300000,90,0.00381238,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SNDK,bybit|futures|SNDKUSDT,8640,8596,8640,0.9949074074074075,1794891600000,1797483300000,90,0.0047138,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,gateio|spot|SPCXON_USDT,8640,4226,8640,0.48912037037037037,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 SPCX,gateio|spot|SPCXX_USDT,8640,6327,8640,0.7322916666666667,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -21,13 +21,13 @@ SPCX,bybit|spot|SPCXXUSDT,8640,5889,8640,0.6815972222222222,1794891600000,179748
 SPCX,bitget|spot|RSPCXUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 SPCX,okx|futures|SPCX-USDT-SWAP,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.0008252553329022,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,gateio|futures|SPCX_USDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,2.13e-05,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SPCX,bitget|futures|SPCXUSDT,8400,8394,8640,0.9715277777777778,1794891600000,1797411300000,90,0.00076,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SPCX,bitget|futures|SPCXUSDT,8640,8634,8640,0.9993055555555556,1794891600000,1797483300000,90,0.00076,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,hyperliquid|futures|xyz:SPCX,8640,8637,8640,0.9996527777777777,1794891600000,1797483300000,720,0.0034204553000000003,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SPCX,lighter|futures|SPCX,8352,8350,8640,0.9664351851851852,1794891600000,1797396900000,720,0.003077,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SPCX,lighter|futures|SPCX,8640,8638,8640,0.9997685185185186,1794891600000,1797483300000,720,0.003077,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,aster|futures|SPCXUSD1,8640,6956,8640,0.8050925925925926,1794891600000,1797483300000,90,-0.00390994,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,aster|futures|SPCXUSDT,8640,4479,8640,0.5184027777777778,1794891600000,1797483300000,90,-0.00049637,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SPCX,binance|futures|SPCXUSD1,8352,5781,8640,0.6690972222222222,1794891600000,1797396900000,87,0.00135656,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-SPCX,binance|futures|SPCXUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,87,-0.00174297,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SPCX,binance|futures|SPCXUSD1,8640,5937,8640,0.6871527777777777,1794891600000,1797483300000,90,0.00135656,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+SPCX,binance|futures|SPCXUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,-0.00174297,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,bybit|futures|SPCXUSDT,8640,8639,8640,0.9998842592592593,1794891600000,1797483300000,90,0.0007638,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,gateio|spot|MUG_USDT,8640,7509,8640,0.8690972222222222,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MU,okx|spot|XMU-USDT,8640,8080,8640,0.9351851851851852,1794891600000,1797483300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
@@ -35,12 +35,12 @@ MU,binance|spot|MUBUSDT,8640,8583,8640,0.9934027777777777,1794891600000,17974833
 MU,bitget|spot|RMUUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 MU,okx|futures|MU-USDT-SWAP,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.0033239966422343,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,gateio|futures|MU_USDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.0015213,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-MU,bitget|futures|MUUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,90,0.005154,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+MU,bitget|futures|MUUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.005154,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,hyperliquid|futures|xyz:MU,8640,8639,8640,0.9998842592592593,1794891600000,1797483300000,720,0.0074065064,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,lighter|futures|MU,8640,8630,8640,0.9988425925925926,1794891600000,1797483300000,720,0.008382,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,aster|futures|MUUSD1,8640,8305,8640,0.9612268518518519,1794891600000,1797483300000,90,0.0016562999999999999,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,aster|futures|MUUSDT,8640,4126,8640,0.4775462962962963,1794891600000,1797483300000,90,0.00301152,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-MU,binance|futures|MUUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,87,0.00402355,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+MU,binance|futures|MUUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.00402355,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,bybit|futures|MUUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.00187278,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 CRCL,gateio|spot|CRCLG_USDT,8640,4307,8640,0.4984953703703704,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 CRCL,gateio|spot|CRCLX_USDT,8640,7109,8640,0.8228009259259259,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -55,7 +55,7 @@ CRCL,okx|futures|CRCL-USDT-SWAP,8640,8639,8640,0.9998842592592593,1794891600000,
 CRCL,hyperliquid|futures|xyz:CRCL,8640,8628,8640,0.9986111111111111,1794891600000,1797483300000,720,0.0056189028000000005,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 CRCL,lighter|futures|CRCL,8640,8578,8640,0.992824074074074,1794891600000,1797483300000,720,0.007411,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 CRCL,aster|futures|CRCLUSDT,8640,5930,8640,0.6863425925925926,1794891600000,1797483300000,90,0.00443156,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-CRCL,binance|futures|CRCLUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,87,0.00737454,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+CRCL,binance|futures|CRCLUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.00775344,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 CRCL,bybit|futures|CRCLUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.0066902,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SKHY,gateio|spot|SKHYON_USDT,8640,4724,8640,0.5467592592592593,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 SKHY,gateio|spot|SKHYG_USDT,8640,4665,8640,0.5399305555555556,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -64,10 +64,10 @@ SKHY,binance|spot|SKHYBUSDT,8640,8331,8640,0.9642361111111111,1794891600000,1797
 SKHY,bitget|spot|RSKHYUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 SKHY,okx|futures|SKHY-USDT-SWAP,8640,8640,8640,1.0,1794891600000,1797483300000,90,-0.0117236721678672,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,gateio|futures|SKHY_USDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,-0.0043473,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
-SKHY,bitget|futures|SKHYUSDT,8352,8351,8640,0.966550925925926,1794891600000,1797396900000,90,0.0046559999999999995,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
+SKHY,bitget|futures|SKHYUSDT,8640,8639,8640,0.9998842592592593,1794891600000,1797483300000,90,0.0046559999999999995,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,lighter|futures|SKHY,8640,8376,8640,0.9694444444444444,1794891600000,1797483300000,720,-0.001509,720,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,aster|futures|SKHYUSDT,8640,5147,8640,0.5957175925925926,1794891600000,1797483300000,94,0.00150296,92,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
-SKHY,binance|futures|SKHYUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,92,-0.007772139999999999,89,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
+SKHY,binance|futures|SKHYUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,95,-0.007772139999999999,92,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 SKHY,bybit|futures|SKHYUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,-0.00321026,90,share_ratio_unverified,已取得实际结算,,5m_trade_close_proxy
 MSTR,gateio|spot|MSTRG_USDT,8640,6194,8640,0.7168981481481481,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MSTR,gateio|spot|MSTRX_USDT,8640,6825,8640,0.7899305555555556,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -81,7 +81,7 @@ MSTR,bitget|futures|MSTRUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0
 MSTR,hyperliquid|futures|xyz:MSTR,8640,8459,8640,0.9790509259259259,1794891600000,1797483300000,720,0.0037706718,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,lighter|futures|MSTR,8640,8274,8640,0.9576388888888889,1794891600000,1797483300000,720,0.004657,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,aster|futures|MSTRUSDT,8640,6358,8640,0.7358796296296296,1794891600000,1797483300000,90,0.008167889999999999,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-MSTR,binance|futures|MSTRUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,87,0.0024363099999999997,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+MSTR,binance|futures|MSTRUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.0024363099999999997,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,bybit|futures|MSTRUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.0038228100000000003,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,gateio|spot|NVDAON_USDT,8640,6420,8640,0.7430555555555556,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 NVDA,gateio|spot|NVDAG_USDT,8640,8171,8640,0.9457175925925926,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -96,7 +96,7 @@ NVDA,bitget|futures|NVDAUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0
 NVDA,hyperliquid|futures|xyz:NVDA,8640,8640,8640,1.0,1794891600000,1797483300000,720,0.0087005486,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,lighter|futures|NVDA,8640,8639,8640,0.9998842592592593,1794891600000,1797483300000,720,0.011843,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,aster|futures|NVDAUSDT,8640,7462,8640,0.8636574074074074,1794891600000,1797483300000,94,0.01335991,92,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-NVDA,binance|futures|NVDAUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,92,0.00653907,89,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+NVDA,binance|futures|NVDAUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,95,0.00666147,92,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,bybit|futures|NVDAUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.00782539,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,gateio|spot|INTCG_USDT,8640,6427,8640,0.7438657407407407,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 INTC,okx|spot|XINTC-USDT,8640,7742,8640,0.8960648148148148,1794891600000,1797483300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
@@ -108,7 +108,7 @@ INTC,bitget|futures|INTCUSDT,8640,8551,8640,0.9896990740740741,1794891600000,179
 INTC,hyperliquid|futures|xyz:INTC,8640,8554,8640,0.9900462962962963,1794891600000,1797483300000,720,0.006078007900000001,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,lighter|futures|INTC,8640,8480,8640,0.9814814814814815,1794891600000,1797483300000,720,0.006885,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,aster|futures|INTCUSDT,8640,3971,8640,0.4596064814814815,1794891600000,1797483300000,90,0.0006527999999999999,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-INTC,binance|futures|INTCUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,87,0.00259057,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+INTC,binance|futures|INTCUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.00270376,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,bybit|futures|INTCUSDT,8640,8635,8640,0.9994212962962963,1794891600000,1797483300000,90,0.00145032,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,gateio|spot|TSLAX_USDT,8640,6285,8640,0.7274305555555556,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 TSLA,gateio|spot|TSLAON_USDT,8640,4952,8640,0.5731481481481482,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -121,9 +121,9 @@ TSLA,okx|futures|TSLA-USDT-SWAP,8640,8640,8640,1.0,1794891600000,1797483300000,9
 TSLA,gateio|futures|TSLA_USDT,8640,8632,8640,0.9990740740740741,1794891600000,1797483300000,90,0.0026172,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,bitget|futures|TSLAUSDT,8640,8602,8640,0.9956018518518519,1794891600000,1797483300000,90,0.0036030000000000003,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,hyperliquid|futures|xyz:TSLA,8640,8634,8640,0.9993055555555556,1794891600000,1797483300000,720,0.0045409729,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-TSLA,lighter|futures|TSLA,8352,8350,8640,0.9664351851851852,1794891600000,1797396900000,720,0.00393,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+TSLA,lighter|futures|TSLA,8640,8638,8640,0.9997685185185186,1794891600000,1797483300000,720,0.00393,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,aster|futures|TSLAUSDT,8640,2746,8640,0.3178240740740741,1794891600000,1797483300000,90,0.00072136,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-TSLA,binance|futures|TSLAUSDT,8352,8352,8640,0.9666666666666667,1794891600000,1797396900000,87,0.00090012,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+TSLA,binance|futures|TSLAUSDT,8640,8640,8640,1.0,1794891600000,1797483300000,90,0.00090012,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,bybit|futures|TSLAUSDT,8640,8637,8640,0.9996527777777777,1794891600000,1797483300000,90,0.00130625,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 HOOD,gateio|spot|HOODX_USDT,8640,4628,8640,0.5356481481481481,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 HOOD,gateio|spot|HOODG_USDT,8640,3662,8640,0.4238425925925926,1794891600000,1797483300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
@@ -138,5 +138,5 @@ HOOD,bitget|futures|HOODUSDT,8640,8441,8640,0.9769675925925926,1794891600000,179
 HOOD,hyperliquid|futures|xyz:HOOD,8640,8324,8640,0.9634259259259259,1794891600000,1797483300000,720,0.0044083467,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 HOOD,lighter|futures|HOOD,8640,7648,8640,0.8851851851851852,1794891600000,1797483300000,720,0.00481,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 HOOD,aster|futures|HOODUSDT,8640,1718,8640,0.1988425925925926,1794891600000,1797483300000,90,0.0009172900000000001,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-HOOD,binance|futures|HOODUSDT,8352,8351,8640,0.966550925925926,1794891600000,1797396900000,87,0.00316384,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+HOOD,binance|futures|HOODUSDT,8640,8639,8640,0.9998842592592593,1794891600000,1797483300000,90,0.00316384,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 HOOD,bybit|futures|HOODUSDT,8640,8567,8640,0.991550925925926,1794891600000,1797483300000,90,0.00393484,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
