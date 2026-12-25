@@ -1,6 +1,6 @@
 # 美股 Top10 基差与资金费率分析
 
-生成时间：2026-12-24T14:02:29.338697+00:00
+生成时间：2026-12-25T02:31:30.016717+00:00
 研究窗口：2026-11-24T05:00:00+00:00 至 2026-12-24T05:00:00+00:00（右端不含）。
 
 ## 样本与口径
@@ -46,8 +46,8 @@ OKX 合约成交额估算与稳定币平价会影响边界排名；不把滚动2
 | NVDA | 合约跨平台 | aster / futures / NVDAUSDT ↔ bitget / futures / NVDAUSDT | 4.43 | 4.50 | 14.83 / 14.08 | 97.7% / 80.6% |
 | NVDA | 合约跨平台 | aster / futures / NVDAUSDT ↔ bybit / futures / NVDAUSDT | 2.91 | 2.99 | 14.44 / 13.59 | 97.7% / 80.6% |
 | NVDA | 本所现货—合约 | okx / futures / NVDA-USDT-SWAP ↔ okx / spot / XNVDA-USDT | 4.29 | 5.37 | 11.34 / 11.35 | 100.0% / 99.9% |
+| INTC | 合约跨平台 | aster / futures / INTCUSDT ↔ bybit / futures / INTCUSDT | 0.00 | 0.00 | 36.09 / 20.50 | 64.5% / 35.5% |
 | INTC | 合约跨平台 | aster / futures / INTCUSDT ↔ okx / futures / INTC-USDT-SWAP | 0.00 | 0.00 | 35.81 / 19.92 | 64.5% / 35.5% |
-| INTC | 合约跨平台 | aster / futures / INTCUSDT ↔ binance / futures / INTCUSDT | -1.66 | 0.00 | 36.29 / 19.94 | 64.5% / 35.5% |
 | INTC | 本所现货—合约 | okx / futures / INTC-USDT-SWAP ↔ okx / spot / XINTC-USDT | 10.31 | 10.18 | 21.56 / 19.55 | 98.1% / 84.7% |
 | TSLA | 合约跨平台 | aster / futures / TSLAUSDT ↔ gateio / futures / TSLA_USDT | -0.94 | -1.93 | 26.66 / 17.59 | 60.4% / 24.5% |
 | TSLA | 合约跨平台 | aster / futures / TSLAUSDT ↔ bybit / futures / TSLAUSDT | -0.26 | -0.53 | 27.19 / 16.70 | 60.4% / 24.5% |
