@@ -78,7 +78,7 @@ MSTR,bitget|spot|RMSTRUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,
 MSTR,okx|futures|MSTR-USDT-SWAP,8640,8640,8640,1.0,1795842000000,1798433700000,90,0.0023825650922579995,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,gateio|futures|MSTR_USDT,8640,8640,8640,1.0,1795842000000,1798433700000,90,0.0012148999999999999,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,bitget|futures|MSTRUSDT,8640,8640,8640,1.0,1795842000000,1798433700000,90,-0.0001489999999999996,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-MSTR,hyperliquid|futures|xyz:MSTR,8352,8110,8640,0.9386574074074074,1795842000000,1798347300000,720,0.0006184739999999998,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+MSTR,hyperliquid|futures|xyz:MSTR,8640,8373,8640,0.9690972222222223,1795842000000,1798433700000,720,0.0006184739999999998,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,lighter|futures|MSTR,8640,8261,8640,0.9561342592592592,1795842000000,1798433700000,720,0.003507,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,aster|futures|MSTRUSDT,8640,6306,8640,0.7298611111111111,1795842000000,1798433700000,90,0.00316434,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MSTR,binance|futures|MSTRUSDT,8640,8640,8640,1.0,1795842000000,1798433700000,90,-0.00122518,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
@@ -105,7 +105,7 @@ INTC,bitget|spot|RINTCUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,
 INTC,okx|futures|INTC-USDT-SWAP,8640,8559,8640,0.990625,1795842000000,1798433700000,90,0.0013586073091797,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,gateio|futures|INTC_USDT,8640,8616,8640,0.9972222222222222,1795842000000,1798433700000,90,0.000487,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,bitget|futures|INTCUSDT,8640,8333,8640,0.9644675925925926,1795842000000,1798433700000,90,0.00247,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-INTC,hyperliquid|futures|xyz:INTC,8352,8171,8640,0.9457175925925926,1795842000000,1798347300000,720,0.0040483749,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+INTC,hyperliquid|futures|xyz:INTC,8640,8453,8640,0.9783564814814815,1795842000000,1798433700000,720,0.0040483749,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,lighter|futures|INTC,8640,8281,8640,0.9584490740740741,1795842000000,1798433700000,720,0.004751,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,aster|futures|INTCUSDT,8640,3148,8640,0.36435185185185187,1795842000000,1798433700000,90,-2.938000000000002e-05,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,binance|futures|INTCUSDT,8640,8634,8640,0.9993055555555556,1795842000000,1798433700000,90,0.00176846,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
