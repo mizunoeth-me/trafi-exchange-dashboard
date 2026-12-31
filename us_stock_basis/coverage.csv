@@ -36,7 +36,7 @@ MU,bitget|spot|RMUUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitg
 MU,okx|futures|MU-USDT-SWAP,8640,8640,8640,1.0,1796014800000,1798606500000,90,0.0012363632454739,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,gateio|futures|MU_USDT,8640,8638,8640,0.9997685185185186,1796014800000,1798606500000,90,0.0007445,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,bitget|futures|MUUSDT,8640,8631,8640,0.9989583333333333,1796014800000,1798606500000,90,0.002284,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-MU,hyperliquid|futures|xyz:MU,8352,8346,8640,0.9659722222222222,1796014800000,1798520100000,720,0.0044752675,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+MU,hyperliquid|futures|xyz:MU,8640,8634,8640,0.9993055555555556,1796014800000,1798606500000,720,0.0044752675,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,lighter|futures|MU,8640,8615,8640,0.9971064814814815,1796014800000,1798606500000,720,0.004953,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,aster|futures|MUUSD1,8640,6392,8640,0.7398148148148148,1796014800000,1798606500000,94,0.00201393,92,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,aster|futures|MUUSDT,8640,4691,8640,0.5429398148148148,1796014800000,1798606500000,94,0.00068253,92,registry_per_share,已取得实际结算,,5m_trade_close_proxy
@@ -121,7 +121,7 @@ TSLA,okx|futures|TSLA-USDT-SWAP,8640,8622,8640,0.9979166666666667,1796014800000,
 TSLA,gateio|futures|TSLA_USDT,8640,8625,8640,0.9982638888888888,1796014800000,1798606500000,90,0.0004611,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,bitget|futures|TSLAUSDT,8640,8507,8640,0.9846064814814814,1796014800000,1798606500000,90,0.002501,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,hyperliquid|futures|xyz:TSLA,8640,8605,8640,0.9959490740740741,1796014800000,1798606500000,720,0.0028903999,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
-TSLA,lighter|futures|TSLA,8352,8350,8640,0.9664351851851852,1796014800000,1798520100000,720,0.003306,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
+TSLA,lighter|futures|TSLA,8640,8638,8640,0.9997685185185186,1796014800000,1798606500000,720,0.003306,720,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,aster|futures|TSLAUSDT,8640,3186,8640,0.36875,1796014800000,1798606500000,90,0.00067453,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,binance|futures|TSLAUSDT,8064,8062,8640,0.9331018518518519,1796014800000,1798433700000,84,0.00060088,84,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 TSLA,bybit|futures|TSLAUSDT,8640,8616,8640,0.9972222222222222,1796014800000,1798606500000,90,0.00065887,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
