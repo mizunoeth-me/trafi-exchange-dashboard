@@ -30,7 +30,7 @@ SPCX,binance|futures|SPCXUSD1,8352,4407,8640,0.5100694444444445,1796187600000,17
 SPCX,binance|futures|SPCXUSDT,8352,8352,8640,0.9666666666666667,1796187600000,1798692900000,87,-0.00050839,87,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 SPCX,bybit|futures|SPCXUSDT,8640,8639,8640,0.9998842592592593,1796187600000,1798779300000,90,0.00040674,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 MU,gateio|spot|MUG_USDT,8640,7503,8640,0.8684027777777777,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
-MU,okx|spot|XMU-USDT,8352,7464,8640,0.8638888888888889,1796187600000,1798692900000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
+MU,okx|spot|XMU-USDT,8640,7729,8640,0.8945601851851852,1796187600000,1798779300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
 MU,binance|spot|MUBUSDT,8640,8362,8640,0.9678240740740741,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MU,bitget|spot|RMUUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 MU,okx|futures|MU-USDT-SWAP,8640,8640,8640,1.0,1796187600000,1798779300000,90,0.0022091151095341,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
@@ -72,7 +72,7 @@ SKHY,bybit|futures|SKHYUSDT,8640,8633,8640,0.9991898148148148,1796187600000,1798
 MSTR,gateio|spot|MSTRG_USDT,8640,4210,8640,0.48726851851851855,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MSTR,gateio|spot|MSTRX_USDT,8640,6107,8640,0.7068287037037037,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MSTR,gateio|spot|MSTRON_USDT,8640,4498,8640,0.5206018518518518,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
-MSTR,okx|spot|XMSTR-USDT,8352,8211,8640,0.9503472222222222,1796187600000,1798692900000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
+MSTR,okx|spot|XMSTR-USDT,8640,8495,8640,0.9832175925925926,1796187600000,1798779300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
 MSTR,binance|spot|MSTRBUSDT,8640,8634,8640,0.9993055555555556,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 MSTR,bitget|spot|RMSTRUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 MSTR,okx|futures|MSTR-USDT-SWAP,8640,8640,8640,1.0,1796187600000,1798779300000,90,0.0013510660073306998,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
@@ -86,7 +86,7 @@ MSTR,bybit|futures|MSTRUSDT,8640,8640,8640,1.0,1796187600000,1798779300000,90,0.
 NVDA,gateio|spot|NVDAON_USDT,8640,5562,8640,0.64375,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 NVDA,gateio|spot|NVDAG_USDT,8640,8012,8640,0.9273148148148148,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 NVDA,gateio|spot|NVDAX_USDT,8640,6911,8640,0.7998842592592592,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
-NVDA,okx|spot|XNVDA-USDT,8352,8333,8640,0.9644675925925926,1796187600000,1798692900000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
+NVDA,okx|spot|XNVDA-USDT,8640,8618,8640,0.9974537037037037,1796187600000,1798779300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
 NVDA,binance|spot|NVDABUSDT,8640,8640,8640,1.0,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 NVDA,bybit|spot|NVDAXUSDT,8640,6496,8640,0.7518518518518519,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 NVDA,bitget|spot|RNVDAUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
@@ -99,7 +99,7 @@ NVDA,aster|futures|NVDAUSDT,8640,7384,8640,0.8546296296296296,1796187600000,1798
 NVDA,binance|futures|NVDAUSDT,8352,8352,8640,0.9666666666666667,1796187600000,1798692900000,87,0.00577877,86,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 NVDA,bybit|futures|NVDAUSDT,8640,8640,8640,1.0,1796187600000,1798779300000,90,0.00476662,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
 INTC,gateio|spot|INTCG_USDT,8640,5613,8640,0.6496527777777777,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
-INTC,okx|spot|XINTC-USDT,8352,6762,8640,0.7826388888888889,1796187600000,1798692900000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
+INTC,okx|spot|XINTC-USDT,8640,6996,8640,0.8097222222222222,1796187600000,1798779300000,0,,0,scaled_share_verified,不适用,,5m_trade_close_proxy
 INTC,binance|spot|INTCBUSDT,8640,7905,8640,0.9149305555555556,1796187600000,1798779300000,0,,0,share_ratio_unverified,不适用,,5m_trade_close_proxy
 INTC,bitget|spot|RINTCUSDT,0,0,8640,0.0,,,0,,0,share_ratio_unverified,不适用,Bitget rToken K线可能为参考市场；不纳入交易价历史,5m_trade_close_proxy
 INTC,okx|futures|INTC-USDT-SWAP,8640,8560,8640,0.9907407407407407,1796187600000,1798779300000,90,0.0013050428349991,90,registry_per_share,已取得实际结算,,5m_trade_close_proxy
